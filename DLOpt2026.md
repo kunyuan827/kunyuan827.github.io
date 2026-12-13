@@ -39,6 +39,8 @@ Kun Yuan, *[Introduction to LLM](https://kunyuan827.github.io/llm2025/)*, PKU 20
 
 ## Materials
 
+[Lecture notes (in draft)](/teaching/DLOpt2026/lecture-notes.pdf)
+
 ### Lecture 1: Introduction <br>
 <!-- - Warm up: Preliminary [[Notes]](https://github.com/kunyuan827/kunyuan827.github.io/raw/master/resources/notes_ch0.pdf) <br> -->
 - Part   I: Introduction to Deep Learning [[Slides]](https://github.com/kunyuan827/kunyuan827.github.io/raw/master/teaching/DLOpt2026/Slides01_Intro_PKU.pdf) <br> 
